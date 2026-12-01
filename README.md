@@ -246,12 +246,6 @@ The effectiveness of these strategies should be measured through repeat purchase
 Retail-Customer-Segmentation/
 ├── README.md
 ├── .gitignore
-├── data/
-│   ├── customers.csv
-│   ├── employees.csv
-│   ├── products.csv
-│   ├── stores.csv
-│   └── transactions.csv
 ├── sql/
 │   ├── 01_TABLE_CREATION.sql
 │   ├── 02_RFM_PREP.sql
@@ -279,6 +273,7 @@ Retail-Customer-Segmentation/
 6. Execute `04_TABLEAU_QUERY.sql` and export the resulting dataset for analysis in Tableau.
 
 **Note:** Database credentials and local file paths must be configured before execution. Utilizing the full Kaggle dataset rather than the subset used in this analysis may produce different results.
+**Data Availability:** Due to file size limitations, the source CSV files are not included in this repository. The original dataset is available through the Kaggle link above. To reproduce this analysis, utilize transactions associated with U.S. stores for the specified time period.
 
 ## Data Source & References
 
