@@ -74,7 +74,7 @@ I utilized an elbow plot to evaluate the appropriate number of clusters (k) and 
 
 #### Elbow Method
 
-![Elbow Plot](visuals/elbow_plot.png)
+![Elbow Plot](visuals/elbow_plot_rfm.png)
 
 The elbow plot provides insight into when adding more clusters begins to yield diminishing returns in reducing Within-Cluster Sum of Squares (WCSS). WCSS essentially tells us how closely the data points are grouped around their respective centroids (cluster centers). A lower WCSS indicates that the data points within each cluster are more tightly grouped.
 
@@ -101,7 +101,7 @@ The four-cluster configuration produced a silhouette score of 0.421 during sampl
 
 #### Final Clustering Model
 
-![Customer Clusters](visuals/cluster_plot.png)
+![Customer Clusters](visuals/cluster_plot_rfm.png)
 
 The final K-Means model successfully segmented 213,509 customers into four groups based on their purchasing behavior.
 
@@ -121,7 +121,7 @@ Three dashboards were developed to support decision-making across different orga
 
 #### Executive Dashboard
 
-![Executive Dashboard](visuals/executive_dashboard.png)
+![Executive Dashboard](visuals/tableau_exec_dashboard.png)
 
 **Purpose:** Provide an overarching view of national performance, with the option to filter to individual store performance.
 
@@ -135,7 +135,7 @@ Three dashboards were developed to support decision-making across different orga
 
 #### Store Manager Dashboard
 
-![Manager Dashboard](visuals/manager_dashboard.png)
+![Manager Dashboard](visuals/tableau_manager_dashboard.png)
 
 **Purpose:** Provide managers with insight into their store's performance and overall employee performance.
 
@@ -149,7 +149,7 @@ Three dashboards were developed to support decision-making across different orga
 
 #### Employee Dashboard
 
-![Employee Dashboard](visuals/employee_dashboard.png)
+![Employee Dashboard](visuals/tableau_employee_dashboard.png)
 
 **Purpose:** Provide employees with insight into their individual performance and illuminate potential outreach opportunities based on customer segmentation results.
 
