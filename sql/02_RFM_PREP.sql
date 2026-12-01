@@ -25,7 +25,7 @@ SELECT invoice_id,
         product_id
 FROM transactions
 GROUP by invoice_id, line, product_id
-HAVING invoice_id > 1;
+HAVING COUNT(*) > 1;
 
 -- CALCULATE RECENCY, FREQUENCY, & MONETARY METRICS
 
@@ -82,7 +82,7 @@ GROUP BY t.customer_id
 ORDER BY Total_Spend DESC;
 
 -- COMBINE ALL TO CREATE THE RMF TABLE (REMOVING PII FOR ANALYSIS)
-CREATE VIEW RFM_US AS  (
+CREATE VIEW rmf_us AS  (
 SELECT t.customer_id, 
         DATEDIFF('2025-04-01', MAX(str_to_date(trans_date, '%m/%d/%Y %H:%i'))) AS Days_since_last_purch,
         SUM(line_total) AS Total_Spend,
@@ -102,7 +102,7 @@ ORDER BY Total_spend DESC);
 SELECT 'customer id', 'Recency', 'Frequency', 'Monetary Value'
 UNION ALL
 SELECT *
-FROM RFM_US
+FROM rmf_us
 INTO OUTFILE 'YOUR_FILE_PATH/rfm_us.txt'
 FIELDS TERMINATED BY '\t'
 OPTIONALLY ENCLOSED BY '"'
