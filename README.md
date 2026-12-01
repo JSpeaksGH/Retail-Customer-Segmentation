@@ -74,7 +74,7 @@ I utilized an elbow plot to evaluate the appropriate number of clusters (k) and 
 
 #### Elbow Method
 
-![Elbow Plot](visuals/elbow_plot_rfm.png)
+![Elbow Plot](visuals/Elbow_Plot_RFM.png)
 
 The elbow plot provides insight into when adding more clusters begins to yield diminishing returns in reducing Within-Cluster Sum of Squares (WCSS). WCSS essentially tells us how closely the data points are grouped around their respective centroids (cluster centers). A lower WCSS indicates that the data points within each cluster are more tightly grouped.
 
@@ -101,7 +101,7 @@ The four-cluster configuration produced a silhouette score of 0.421 during sampl
 
 #### Final Clustering Model
 
-![Customer Clusters](visuals/cluster_plot_rfm.png)
+![Customer Clusters](visuals/Cluster_Plot_RFM.png)
 
 The final K-Means model successfully segmented 213,509 customers into four groups based on their purchasing behavior.
 
