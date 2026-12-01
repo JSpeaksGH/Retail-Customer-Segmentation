@@ -240,10 +240,18 @@ The effectiveness of these strategies should be measured through repeat purchase
 
 ## Repository Structure
 
+## Repository Structure
+
 ```text
 Retail-Customer-Segmentation/
 ├── README.md
 ├── .gitignore
+├── data/
+│   ├── customers.csv
+│   ├── employees.csv
+│   ├── products.csv
+│   ├── stores.csv
+│   └── transactions.csv
 ├── sql/
 │   ├── 01_TABLE_CREATION.sql
 │   ├── 02_RFM_PREP.sql
